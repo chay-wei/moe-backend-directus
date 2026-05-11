@@ -101,27 +101,28 @@ The CMS contains the following collections:
 
 ## Collections Sidebar
 
-```md
 ![Collections Sidebar](docs/collections-sidebar.png)
-```
 
 ---
 
 ## News Collection Schema
 
-```md
 ![News Schema](docs/news-collection.png)
-```
+
 
 ---
 
 ## Sample CMS Records
 
-```md
+Homepage
 ![Homepage](docs/entry-homepage.png)
+
+News
 ![News](docs/entry-news.png)
+
+About Us
 ![About Us](docs/entry-aboutus.png)
-```
+
 
 ---
 
