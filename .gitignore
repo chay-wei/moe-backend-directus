@@ -1,0 +1,10 @@
+# Directus Uploads
+uploads/
+
+# Environment Variables
+.env
+
+# Logs and Database
+*.log
+*.db
+.DS_Store
