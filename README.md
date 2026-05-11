@@ -102,7 +102,7 @@ The CMS contains the following collections:
 ## Collections Sidebar
 
 ```md
-![Collections Sidebar](./docs/collections-sidebar.png)
+![Collections Sidebar](docs/collections-sidebar.png)
 ```
 
 ---
@@ -110,7 +110,7 @@ The CMS contains the following collections:
 ## News Collection Schema
 
 ```md
-![News Schema](./docs/news-collection.png)
+![News Schema](docs/news-collection.png)
 ```
 
 ---
@@ -118,9 +118,9 @@ The CMS contains the following collections:
 ## Sample CMS Records
 
 ```md
-![Homepage](./docs/entry-homepage.png)
-![News](./docs/entry-news.png)
-![About Us](./docs/entry-aboutus.png)
+![Homepage](docs/entry-homepage.png)
+![News](docs/entry-news.png)
+![About Us](docs/entry-aboutus.png)
 ```
 
 ---
